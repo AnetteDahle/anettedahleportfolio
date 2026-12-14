@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "skills",
+  "info": {
+    "singularName": "skill",
+    "pluralName": "skills",
+    "displayName": "Skill"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "group": {
+      "type": "enumeration",
+      "enum": [
+        "languages",
+        "frameworks",
+        "infrastructure",
+        "practice"
+      ],
+      "required": true
+    },
+    "level": {
+      "type": "integer",
+      "min": 1,
+      "max": 5,
+      "default": 3,
+      "required": true
+    }
+  }
+}
