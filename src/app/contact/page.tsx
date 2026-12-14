@@ -11,7 +11,7 @@ export default async function ContactPage() {
   return (
     <section className="wrap page contact">
       <header className="page__head contact__head">
-        <p className="eyebrow reveal">Contact · replies within two working days</p>
+        <p className="eyebrow reveal">Contact · usually replies within two working days</p>
         <h1 className="page__title reveal" style={{ '--i': 1 } as React.CSSProperties}>
           Let’s <em>talk.</em>
         </h1>
