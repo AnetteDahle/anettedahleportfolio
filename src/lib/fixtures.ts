@@ -188,13 +188,15 @@ export const credentials: Credential[] = [
 ]
 
 export const skills: Skill[] = [
-  { name: 'TypeScript', group: 'languages', level: 5 },
+  { name: 'JavaScript', group: 'languages', level: 4 },
+  { name: 'TypeScript', group: 'languages', level: 3 },
   { name: 'SQL', group: 'languages', level: 4 },
-  { name: 'Bash', group: 'languages', level: 4 },
-  { name: 'Next.js', group: 'frameworks', level: 5 },
-  { name: 'React', group: 'frameworks', level: 5 },
-  { name: 'AWS', group: 'infrastructure', level: 4 },
-  { name: 'Networking', group: 'infrastructure', level: 4 },
+  { name: 'Bash', group: 'languages', level: 3 },
+  { name: 'Laravel', group: 'frameworks', level: 5 },
+  { name: 'Next.js', group: 'frameworks', level: 4 },
+  { name: 'React', group: 'frameworks', level: 3 },
+  { name: 'AWS', group: 'infrastructure', level: 2 },
+  { name: 'Networking', group: 'infrastructure', level: 3 },
   { name: 'Accessibility', group: 'practice', level: 4 },
   { name: 'Customer support', group: 'practice', level: 5 },
   { name: 'Observability', group: 'practice', level: 3 },
