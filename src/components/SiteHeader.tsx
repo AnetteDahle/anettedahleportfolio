@@ -13,17 +13,32 @@ const NAV = [
 
 function Clock({ timezone, location }: { timezone: string; location: string }) {
   const [now, setNow] = useState<string | null>(null)
+  const [isOnline, setIsOnline] = useState<boolean>(false)
   useEffect(() => {
     const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: timezone })
-    const tick = () => setNow(fmt.format(new Date()))
+    const workingHours = new Intl.DateTimeFormat('en-GB', { weekday: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: timezone })
+    const tick = () => {
+      const date = new Date()
+
+      setNow(fmt.format(date))
+      const parts = workingHours.formatToParts(date)
+      const weekday = parts.find(p => p.type === 'weekday')?.value
+      const hour = Number(parts.find(p => p.type === 'hour')?.value)
+      const minute = Number(parts.find(p => p.type === 'minute')?.value)
+
+      const isWeekday = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].includes(weekday ?? '')
+      const time = hour * 60 + minute
+      setIsOnline(isWeekday && time >= 480 && time < 961) // 08:00–16:00
+      console.log({ timezone, weekday, hour, minute, time, isWeekday })
+    }
     tick()
     const id = setInterval(tick, 15_000)
     return () => clearInterval(id)
   }, [timezone])
   return (
     <span className="clock" title={`Local time in ${location}`}>
-      <span className="clock__dot" aria-hidden />
-      {location.split(',')[0]} <span className="clock__time">{now ?? '--:--'}</span>
+      <span className="clock__dot" style={{ background: isOnline ? 'var(--online)' : 'var(--accent)' }} aria-hidden />
+      {location.split(',')[1]} <span className="clock__time">{now ?? '--:--'}</span>
     </span>
   )
 }
