@@ -29,7 +29,6 @@ function Clock({ timezone, location }: { timezone: string; location: string }) {
       const isWeekday = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].includes(weekday ?? '')
       const time = hour * 60 + minute
       setIsOnline(isWeekday && time >= 480 && time < 961) // 08:00–16:00
-      console.log({ timezone, weekday, hour, minute, time, isWeekday })
     }
     tick()
     const id = setInterval(tick, 15_000)
