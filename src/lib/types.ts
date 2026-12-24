@@ -7,7 +7,7 @@ export type Media = {
 
 export const PROJECT_CATEGORIES = {
   web: 'Web apps',
-  full: 'Full-stack apps',
+  full: 'Full-stack',
   infrastructure: 'Infrastructure',
   tools: 'Tools & CLI',
   academic: 'Academic',

@@ -25,7 +25,7 @@ export const profile: Profile = {
   email: 'contact@anettedahle.no',
   socials: [
     { platform: 'github', label: 'GitHub', handle: '@anettedahle', url: 'https://github.com/AnetteDahle' },
-    { platform: 'linkedin', label: 'LinkedIn', handle: 'in/anettedahle', url: 'https://www.linkedin.com/in/anette-d/' },
+    { platform: 'linkedin', label: 'LinkedIn', handle: 'in/anette-d', url: 'https://www.linkedin.com/in/anette-d/' },
     // { platform: 'bluesky', label: 'Bluesky', handle: '@anette.dev', url: 'https://bsky.app/' },
     // { platform: 'mastodon', label: 'Mastodon', handle: '@anette@hachyderm.io', url: 'https://hachyderm.io/' },
   ],
@@ -167,7 +167,7 @@ export const credentials: Credential[] = [
   },
   {
     id: 'fagbrev',
-    title: 'Vocational Certificate (Fagbrev) — IT Consultant',
+    title: 'Higher vocational education (Fagbrev) — IT Consultant',
     issuer: 'Vestland Fylkeskommune',
     category: 'education',
     issued: '2019-06-14',
@@ -177,7 +177,7 @@ export const credentials: Credential[] = [
   },
   {
     id: 'fagskole',
-    title: 'Certificate (Fagskole grad) — Web Development',
+    title: 'Higher vocational degree (Fagskole grad) — Web Development',
     issuer: 'Noroff Fagskole',
     category: 'education', 
     issued: '2023-06-20',
@@ -195,7 +195,7 @@ export const skills: Skill[] = [
   { name: 'Laravel', group: 'frameworks', level: 5 },
   { name: 'Next.js', group: 'frameworks', level: 4 },
   { name: 'React', group: 'frameworks', level: 3 },
-  { name: 'AWS', group: 'infrastructure', level: 2 },
+  { name: 'DB', group: 'infrastructure', level: 3 },
   { name: 'Networking', group: 'infrastructure', level: 3 },
   { name: 'Accessibility', group: 'practice', level: 4 },
   { name: 'Customer support', group: 'practice', level: 5 },

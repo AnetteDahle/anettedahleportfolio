@@ -390,6 +390,19 @@ main {
   border-radius: 50%;
   background: var(--accent);
 }
+.lang__icon {
+  width: 0.85em;
+  height: 0.85em;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  transition: color 0.1s ease-in-out;
+}
+
+.lang__icon:hover, .lang__icon:focus-visible {
+  color: var(--accent);
+  transition: color 0.1s ease-in-out;
+}
+
 .clock__time {
   color: var(--ink);
   font-variant-numeric: tabular-nums;
