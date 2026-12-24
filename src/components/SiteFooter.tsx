@@ -33,10 +33,14 @@ export function SiteFooter({ profile }: { profile: Profile }) {
           </ul>
         </div>
         <div className="site-footer__colophon">
-          <p className="eyebrow">Colophon</p>
+          <p className="eyebrow">Credits</p>
+          <ul className="plain">
+            <li><Link className="link-underline" href="/credits">Credits</Link></li>
+          </ul>
+          {/* <p className="eyebrow">Colophon</p>
           <p>
             Set in Instrument Serif, Schibsted Grotesk &amp; JetBrains Mono. Built with Next.js, content from Strapi, images through Netlify Image CDN.
-          </p>
+          </p> */}
         </div>
       </div>
       <p className="site-footer__wordmark" aria-hidden>
